@@ -5,8 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0283-move-zeroes) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0238-product-of-array-except-self) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
