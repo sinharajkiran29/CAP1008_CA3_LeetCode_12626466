@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0125-valid-palindrome) |
+| [0412-fizz-buzz](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0412-fizz-buzz) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1929-concatenation-of-array) |
 ## Counting Sort
 |  |
