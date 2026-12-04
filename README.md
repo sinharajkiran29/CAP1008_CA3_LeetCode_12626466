@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1512-number-of-good-pairs) |
+| [1672-richest-customer-wealth](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
 |  |
@@ -69,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
