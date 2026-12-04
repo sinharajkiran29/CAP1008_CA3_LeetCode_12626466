@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0283-move-zeroes) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1929-concatenation-of-array) |
 ## Prefix Sum
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0268-missing-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1512-number-of-good-pairs) |
 ## Binary Search
 |  |
