@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0238-product-of-array-except-self](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0238-product-of-array-except-self) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/sinharajkiran29/CAP1008_CA3_LeetCode_12626466/tree/master/1512-number-of-good-pairs) |
